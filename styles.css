@@ -1,0 +1,52 @@
+h1{
+    color:rgb( rgb(146, 114, 9));
+    text-align: center;
+    background-color: bisque;
+    height: 50px;
+    border-radius:0px;
+    left: 200px;
+
+}
+h2{
+    color:rgb(rgb(187, 137, 18));
+    background-color: rgb(148, 96, 6);
+    text-align: left;
+}
+.box{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+.Education{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+
+}
+body{
+    background-color:rgb(235, 212, 181) ;
+
+}
+.profile-pic{
+    width: 200px;
+    border-radius: 100px;
+    object-fit: cover;
+}
+.profile-header{
+    display:flex;
+    gap:100px;
+    align-items: center;
+    
+}
+.skills{
+    
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.right-rectangle
+{
+  width: 450px;              /* width of rectangle */
+  height: 850px;             /* height of rectangle */
+  background-color: rgb(233, 221, 186);   /* rectangle color */
+  color:black;              /* text color */
+  position: absolute;        /* position it on the page */
+  top: 0px;                 /* distance from top */
+  right: 0px;               /* distance from right */
+  padding: 78px;             /* space inside rectangle */
+  box-sizing: border-box;    /* include padding in width/height */
+}
